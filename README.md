@@ -1,30 +1,52 @@
-# 🍔 ZyberBite — Online Food Ordering System (OFOS)
+# 🍔 ZyberBite — Online Food Ordering Web Application
 
-A Java web application for the **Higher Diploma in Software Engineering** SRS project.
-Built with **Servlets + JSP + Hibernate + MySQL**, deployed on **Tomcat 9**, with **Stripe** payments
-and a **Fetch API / JSON** frontend for cart actions.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JSP & Servlets](https://img.shields.io/badge/JSP_%26_Servlets-007396?style=for-the-badge&logo=java&logoColor=white)
+![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat_9-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
-> 📖 Full step-by-step setup instructions are in **[SETUP_GUIDE.md](SETUP_GUIDE.md)**.
+**ZyberBite** (*"Good food, delivered with love"*) is a full-stack online food ordering web application built with **Java (Servlets & JSP)**, **Hibernate ORM**, **MySQL**, and **Apache Tomcat**. It features a clean, modern ordering storefront, category-based menu browsing, cart and checkout workflows, order tracking, Stripe payment integration, email verification, and an admin dashboard.
 
-## Quick start
-```bash
-# 1. Create DB (in MySQL Workbench, run): db/zyberbite_schema.sql
-# 2. Edit DB credentials in: src/main/resources/hibernate.cfg.xml
-# 3. Build:
-mvn clean package
-# 4. Deploy target/zyberbite.war to <TOMCAT9>/webapps/ and start Tomcat
-# 5. Open:
-http://localhost:8080/zyberbite/
-```
+---
 
-## Demo logins
-- **Admin:** `admin@zyberbite.com` / `Admin@123`
-- **Customer:** sign up, then verify via the link printed in the Tomcat console (demo email mode).
+## ✨ Key Features
 
-## Features
-Sign In · Sign Up · Email Verification · Home · Basic & Advanced Search · Single Item View ·
-Session + DB Cart · Checkout · Stripe Payment / COD · Order History · Pagination ·
-Admin product & image upload · Sales Reports · User management · Role-based access control.
+- **Modern Storefront & Category Browsing:** Responsive home page with search, craving categories (*Pizza, Burgers, Rice & Curry, Drinks, Desserts*), and featured dishes.
+- **User Authentication & Verification:** Sign up, login, logout, password hashing (`jBCrypt`), and email verification (`JavaMail`).
+- **Shopping Cart & Checkout:** Persistent cart management, quantity updates, delivery details, and checkout flow.
+- **Order Tracking & Receipts:** Customer order history, order status tracking, confirmation pages, and downloadable/printable receipts.
+- **Payment Integration:** Integrated with **Stripe** (`stripe-java`) alongside Cash on Delivery support.
+- **Admin Dashboard:** Manage menu items, categories, users, and view order reports.
 
-## Tech
-Java 11 · Maven · Servlet/JSP (JSTL) · Hibernate 5.6 · MySQL 8 · Tomcat 9 · Stripe · BCrypt · Gson.
+---
+
+## 🛠️ Tech Stack
+
+- **Backend:** Java, Jakarta/Javax Servlets, JSP, JSTL, Hibernate ORM, MVC & DAO Pattern
+- **Database:** MySQL 8
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Integrations:** Stripe API, JavaMail API, Gson, BCrypt
+- **Server & Build:** Apache Tomcat 9, Maven (`pom.xml`)
+
+---
+
+## 📁 Project Structure
+
+```text
+zyberbite/
+├── db/                          # SQL database schema / seed files
+├── src/
+│   └── main/
+│       ├── java/com/zyberbite/
+│       │   ├── dao/             # CartDao, CategoryDao, FoodItemDao, OrderDao, UserDao
+│       │   ├── filter/          # AuthFilter
+│       │   ├── model/           # Entity models (User, FoodItem, Order, CartItem, etc.)
+│       │   ├── servlet/         # Controllers (Home, Cart, Checkout, Order, Admin, Payment)
+│       │   └── util/            # HibernateUtil, EmailUtil, PasswordUtil, StripeConfig
+│       ├── resources/           # hibernate.cfg.xml & configuration
+│       └── webapp/
+│           ├── WEB-INF/views/   # JSP pages (home, login, cart, checkout, orders, admin)
+│           └── assets/          # CSS, JS, and uploaded food images
+└── pom.xml
