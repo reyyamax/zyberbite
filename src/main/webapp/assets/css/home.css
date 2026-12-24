@@ -1,0 +1,140 @@
+/* =====================================================================
+   ZyberBite — custom theme layer (works WITH Bootstrap 5)
+   Bootstrap handles the responsive grid; this adds the unique look.
+   ===================================================================== */
+:root{
+    --o:#ff5a1f; --o2:#ff7a3c; --ink:#19120d; --muted:#8a7c70;
+    --line:#efe7df; --cream:#fff8f2; --paper:#fffdfb; --dark:#1a120c; --gold:#ffc24b;
+}
+body{font-family:'Poppins','Segoe UI',Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+
+/* ---- navbar ---- */
+.zb-nav{border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(60,30,10,.05)}
+.zb-logo{font-weight:900;font-size:1.4rem;color:var(--o)!important;letter-spacing:-.5px}
+.zb-logo span{color:var(--ink)}
+.zb-nav .nav-link{font-weight:600;color:#5b5249!important}
+.zb-nav .nav-link:hover{color:var(--o)!important}
+.zb-cartbadge{background:var(--o);color:#fff;font-size:.7rem}
+.zb-btn{background:linear-gradient(135deg,var(--o),var(--o2));color:#fff!important;font-weight:700;border:none;border-radius:10px;padding:8px 18px}
+.zb-btn:hover{filter:brightness(1.05);color:#fff}
+
+/* ---- section heading ---- */
+.zb-kicker{display:inline-block;color:var(--o);font-weight:800;font-size:.74rem;letter-spacing:2px;text-transform:uppercase;background:#fff1e8;padding:5px 12px;border-radius:99px;margin-bottom:10px}
+.zb-h2{font-size:2rem;font-weight:800;letter-spacing:-.6px}
+.zb-more{color:var(--o);font-weight:700;text-decoration:none}
+.zb-more:hover{text-decoration:underline}
+
+/* ---- HERO ---- */
+.zb-hero{position:relative;overflow:hidden;background:
+        radial-gradient(900px 480px at 95% -8%, #ffe7d3 0%, transparent 58%),
+        radial-gradient(700px 480px at -8% 115%, #ffe0e9 0%, transparent 52%),var(--paper)}
+.zb-badge{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);padding:8px 16px;border-radius:99px;font-size:.82rem;font-weight:700;box-shadow:0 6px 16px rgba(60,30,10,.07)}
+.zb-badge .pp{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18);animation:pz 1.6s infinite}
+@keyframes pz{50%{box-shadow:0 0 0 9px rgba(34,197,94,0)}}
+.zb-title{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;font-weight:900;letter-spacing:-1.5px}
+.zb-title .g{background:linear-gradient(120deg,var(--o),#ff3d71);-webkit-background-clip:text;background-clip:text;color:transparent}
+.zb-lead{font-size:1.1rem;color:var(--muted);line-height:1.65}
+.zb-search{display:flex;background:#fff;border:1px solid var(--line);border-radius:16px;padding:7px;box-shadow:0 18px 40px rgba(255,90,31,.12)}
+.zb-search input{flex:1;border:none;outline:none;padding:13px 16px;font-size:1rem;background:none;font-family:inherit}
+.zb-search button{border:none;color:#fff;font-weight:800;padding:0 26px;border-radius:12px;background:linear-gradient(135deg,var(--o),#ff3d71)}
+.zb-quick a{background:#fff;border:1px solid var(--line);color:#5b5249;padding:5px 13px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.85rem}
+.zb-quick a:hover{border-color:var(--o);color:var(--o)}
+.zb-stat .n{font-size:1.6rem;font-weight:900}.zb-stat .n span{color:var(--o)}
+.zb-stat .l{font-size:.76rem;color:var(--muted)}
+
+.zb-hero-img{position:relative;border-radius:28px;overflow:hidden;border:8px solid #fff;box-shadow:0 36px 70px rgba(60,30,10,.28);aspect-ratio:1/1}
+.zb-hero-img .sl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease;transform:scale(1.08)}
+.zb-hero-img .sl.on{opacity:1;transform:scale(1)}
+.zb-hero-img .dots{position:absolute;bottom:14px;left:0;right:0;display:flex;gap:7px;justify-content:center;z-index:3}
+.zb-hero-img .dots span{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.6);cursor:pointer}
+.zb-hero-img .dots span.on{background:#fff;width:24px;border-radius:99px}
+.zb-chip{position:absolute;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 14px 30px rgba(60,30,10,.18);font-weight:800;font-size:.82rem;display:flex;align-items:center;gap:9px;z-index:4}
+.zb-chip small{display:block;font-weight:500;color:var(--muted);font-size:.68rem}
+.zb-chip .e{font-size:1.4rem}
+
+/* ---- marquee ---- */
+.zb-marquee{background:var(--dark);color:#fff;padding:13px 0;overflow:hidden;white-space:nowrap}
+.zb-marquee .t{display:inline-flex;gap:42px;animation:scroll 22s linear infinite;font-weight:700;font-size:.92rem}
+.zb-marquee .o{color:var(--gold)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---- category tile ---- */
+.zb-cat{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 10px;text-align:center;text-decoration:none;color:var(--ink);transition:.2s;position:relative;overflow:hidden;height:100%}
+.zb-cat::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,var(--o),#ff3d71);opacity:0;transition:.2s}
+.zb-cat:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(255,90,31,.2);color:#fff}
+.zb-cat:hover::before{opacity:1}
+.zb-cat .iw{position:relative;z-index:2;width:78px;height:78px;margin:0 auto 10px;border-radius:50%;overflow:hidden;border:3px solid var(--cream)}
+.zb-cat .iw img{width:100%;height:100%;object-fit:cover}
+.zb-cat b,.zb-cat small{position:relative;z-index:2}
+.zb-cat small{color:var(--muted)}.zb-cat:hover small{color:rgba(255,255,255,.85)}
+
+/* ---- filter + chips ---- */
+.zb-filter{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 8px 22px rgba(60,30,10,.06)}
+.zb-filter .form-control,.zb-filter .form-select{border:1.6px solid var(--line);background:var(--cream);border-radius:11px}
+.zb-filter .form-control:focus,.zb-filter .form-select:focus{border-color:var(--o);box-shadow:0 0 0 3px rgba(255,90,31,.12)}
+.zb-go{background:linear-gradient(135deg,var(--o),var(--o2));color:#fff;font-weight:800;border:none;border-radius:11px}
+.zb-go:hover{color:#fff;filter:brightness(1.05)}
+.zb-chip-link{padding:8px 16px;border-radius:99px;font-size:.85rem;font-weight:700;text-decoration:none;background:#fff;border:1.5px solid var(--line);color:#5b5249}
+.zb-chip-link:hover{border-color:var(--o);color:var(--o)}
+.zb-chip-link.on{background:linear-gradient(135deg,var(--o),var(--o2));color:#fff;border-color:transparent}
+
+/* ---- food card ---- */
+.zb-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;height:100%;display:flex;flex-direction:column;transition:.22s;position:relative}
+.zb-card:hover{transform:translateY(-7px);box-shadow:0 24px 48px rgba(60,30,10,.16)}
+.zb-imw{position:relative;height:180px;overflow:hidden;background:#f3efe9}
+.zb-imw img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.zb-card:hover .zb-imw img{transform:scale(1.1)}
+.zb-tag{position:absolute;top:11px;left:11px;background:rgba(255,255,255,.94);color:var(--o);font-size:.7rem;font-weight:800;padding:4px 11px;border-radius:99px}
+.zb-fav{position:absolute;top:9px;right:9px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);border:none;cursor:pointer;font-size:.9rem}
+.zb-cb{padding:15px;flex:1;display:flex;flex-direction:column}
+.zb-cb h3{font-size:1.05rem;font-weight:800;margin-bottom:4px}
+.zb-rt{font-size:.76rem;color:#f59e0b;margin-bottom:7px}.zb-rt .gr{color:#dcd2c8}
+.zb-ds{color:var(--muted);font-size:.83rem;flex:1;margin-bottom:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.zb-price{font-size:1.2rem;font-weight:900;color:var(--o)}
+.zb-add{border:none;color:#fff;font-weight:800;font-size:.84rem;padding:9px 15px;border-radius:11px;background:linear-gradient(135deg,var(--o),var(--o2))}
+.zb-add:hover{filter:brightness(1.05)}
+
+/* ---- pager ---- */
+.zb-pager a,.zb-pager span{min-width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;padding:0 12px;border:1.5px solid var(--line);border-radius:11px;background:#fff;font-weight:700;text-decoration:none;color:#5b5249}
+.zb-pager a:hover{border-color:var(--o);color:var(--o)}
+.zb-pager .on{background:linear-gradient(135deg,var(--o),var(--o2));color:#fff;border-color:transparent}
+
+/* ---- about ---- */
+.zb-about-img{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 28px 56px rgba(60,30,10,.2);aspect-ratio:4/3}
+.zb-about-img img{width:100%;height:100%;object-fit:cover}
+.zb-about-img .float{position:absolute;bottom:16px;left:16px;background:#fff;border-radius:14px;padding:11px 15px;box-shadow:0 12px 26px rgba(60,30,10,.18);display:flex;align-items:center;gap:10px}
+.zb-about-img .float .e{font-size:1.7rem}
+.zb-feat .e{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:1.35rem;background:linear-gradient(135deg,#fff0e6,#ffe0cc);flex-shrink:0}
+.zb-feat h4{font-size:.98rem;margin-bottom:2px}
+.zb-feat p{color:var(--muted);font-size:.82rem;margin:0}
+
+/* ---- steps ---- */
+.zb-soft{background:var(--cream)}
+.zb-step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 18px;text-align:center;position:relative;height:100%}
+.zb-step .nm{position:absolute;top:12px;right:16px;font-size:2.1rem;font-weight:900;color:#f1e9e1}
+.zb-step .e{width:58px;height:58px;border-radius:16px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;background:linear-gradient(135deg,#fff0e6,#ffe0cc)}
+.zb-step h4{font-size:1rem;margin-bottom:5px}
+.zb-step p{color:var(--muted);font-size:.84rem;margin:0}
+
+/* ---- reviews ---- */
+.zb-review{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;height:100%;position:relative}
+.zb-review .q{position:absolute;top:12px;right:18px;font-size:3rem;color:#f3ece4;font-family:Georgia,serif;line-height:1}
+.zb-review .stars{color:#f59e0b;margin-bottom:10px}
+.zb-review p{color:#3f3833;font-size:.92rem;line-height:1.6;margin-bottom:14px}
+.zb-av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--o),var(--o2));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}
+
+/* ---- CTA ---- */
+.zb-cta{background:linear-gradient(120deg,var(--dark),#41210f);border-radius:28px;color:#fff;padding:46px;position:relative;overflow:hidden}
+.zb-cta::after{content:"🍔";position:absolute;font-size:14rem;right:-20px;bottom:-60px;opacity:.07;transform:rotate(-14deg)}
+.zb-cta h2{font-size:2rem;font-weight:900}
+.zb-cta .code{background:rgba(255,255,255,.13);border:1.6px dashed rgba(255,255,255,.55);padding:16px 26px;border-radius:14px;text-align:center}
+.zb-cta .code .c{font-size:1.6rem;font-weight:900;letter-spacing:2px;color:var(--gold)}
+
+/* ---- footer ---- */
+.zb-footer{background:#fff;border-top:1px solid var(--line);padding:34px 0;color:var(--muted);margin-top:10px}
+.zb-foot-logo{font-weight:900;color:var(--o);font-size:1.2rem;margin-bottom:6px}
+.zb-foot-logo span{color:var(--ink)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.8,.2,1)}
+.rv.show{opacity:1;transform:none}

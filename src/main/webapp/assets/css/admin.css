@@ -1,0 +1,98 @@
+/* =====================================================================
+   ZyberBite — Premium Admin Dashboard
+   ===================================================================== */
+.admin{--o:#ff6b35;--o2:#ff8a4c;--ink:#1d1712;--muted:#8a7f76;--line:#eee7df;
+    --cream:#fff8f2;--green:#22c55e;--blue:#3b82f6;--purple:#8b5cf6;--red:#ef4444}
+
+.admin-shell{background:#faf7f3;min-height:calc(100vh - 64px);padding:26px 0 50px}
+
+/* ---- header ---- */
+.admin-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:24px}
+.admin-head .htitle h1{font-size:1.7rem;font-weight:800;letter-spacing:-.5px}
+.admin-head .htitle p{color:var(--muted);font-size:.9rem;margin-top:2px}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap}
+.a-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:11px;font-weight:700;
+    font-size:.88rem;text-decoration:none;cursor:pointer;border:none;transition:.16s}
+.a-btn.primary{background:linear-gradient(135deg,var(--o),var(--o2));color:#fff;box-shadow:0 8px 18px rgba(255,107,53,.32)}
+.a-btn.primary:hover{transform:translateY(-2px)}
+.a-btn.ghost{background:#fff;color:#5b5249;border:1.5px solid var(--line)}
+.a-btn.ghost:hover{border-color:var(--o);color:var(--o)}
+
+/* ---- stat cards ---- */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-bottom:26px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;position:relative;overflow:hidden;
+    display:flex;align-items:center;gap:16px;transition:.2s}
+.kpi:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,36,48,.1)}
+.kpi .ico{width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;
+    font-size:1.5rem;flex-shrink:0;color:#fff}
+.kpi.rev .ico{background:linear-gradient(135deg,#22c55e,#16a34a)}
+.kpi.ord .ico{background:linear-gradient(135deg,#3b82f6,#2563eb)}
+.kpi.prod .ico{background:linear-gradient(135deg,#ff6b35,#ff8a4c)}
+.kpi.cust .ico{background:linear-gradient(135deg,#8b5cf6,#7c3aed)}
+.kpi .num{font-size:1.7rem;font-weight:800;line-height:1.1}
+.kpi .label{color:var(--muted);font-size:.82rem;margin-top:3px}
+.kpi .spark{position:absolute;right:-10px;bottom:-12px;font-size:4.6rem;opacity:.06}
+
+/* ---- layout: form + list ---- */
+.admin-grid{display:grid;grid-template-columns:360px 1fr;gap:22px;align-items:start}
+@media(max-width:900px){.admin-grid{grid-template-columns:1fr}}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card-h{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:9px}
+.card-h .ci{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#fff1e8,#ffe0cc);
+    display:flex;align-items:center;justify-content:center;font-size:1rem}
+.card-h h3{font-size:1.05rem;font-weight:700}
+.card-b{padding:20px}
+
+/* ---- form ---- */
+.fg{margin-bottom:14px}
+.fg label{display:block;font-weight:600;font-size:.8rem;margin-bottom:6px;color:#5b5249}
+.fg input,.fg textarea,.fg select{width:100%;padding:11px 13px;border:1.6px solid var(--line);border-radius:11px;
+    font-size:.92rem;font-family:inherit;background:var(--cream);transition:.16s}
+.fg input:focus,.fg textarea:focus,.fg select:focus{outline:none;border-color:var(--o);background:#fff;
+    box-shadow:0 0 0 3px rgba(255,107,53,.13)}
+.fg-row{display:flex;gap:12px}.fg-row .fg{flex:1}
+
+/* image dropzone */
+.dropzone{border:2px dashed #e6ddd3;border-radius:14px;padding:18px;text-align:center;cursor:pointer;
+    background:var(--cream);transition:.16s}
+.dropzone:hover{border-color:var(--o);background:#fff7f2}
+.dropzone .dz-ico{font-size:1.8rem;margin-bottom:6px}
+.dropzone .dz-txt{font-size:.84rem;color:var(--muted)}
+.dropzone input[type=file]{display:none}
+.dz-preview{margin-top:12px;display:none}
+.dz-preview img{width:100%;max-height:160px;object-fit:cover;border-radius:11px;border:1px solid var(--line)}
+
+.submit-btn{width:100%;border:none;cursor:pointer;color:#fff;font-weight:800;font-size:.95rem;padding:13px;
+    border-radius:12px;background:linear-gradient(135deg,var(--o),var(--o2));box-shadow:0 8px 18px rgba(255,107,53,.3);transition:.16s}
+.submit-btn:hover{transform:translateY(-2px)}
+
+/* ---- product table ---- */
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid var(--line)}
+.toolbar input{flex:1;min-width:160px;padding:10px 13px;border:1.6px solid var(--line);border-radius:10px;font-size:.9rem;background:var(--cream);font-family:inherit}
+.toolbar input:focus{outline:none;border-color:var(--o);background:#fff}
+.count-pill{background:#fff1e8;color:var(--o);font-weight:700;font-size:.78rem;padding:5px 12px;border-radius:99px}
+
+.tbl{width:100%;border-collapse:collapse}
+.tbl th,.tbl td{padding:13px 16px;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl th{background:#fcf9f6;font-weight:700;color:#5b5249;font-size:.78rem;text-transform:uppercase;letter-spacing:.4px}
+.tbl tr:last-child td{border-bottom:none}
+.tbl tr:hover td{background:#fcf9f6}
+.tbl .pimg{width:52px;height:52px;border-radius:11px;object-fit:cover;background:#f0ebe4;border:1px solid var(--line)}
+.tbl .pname{font-weight:700;color:var(--ink)}
+.tbl .pid{color:#bdb3a9;font-size:.78rem;font-weight:600}
+.tbl .price{font-weight:800;color:#e85a28}
+.badge{padding:4px 11px;border-radius:99px;font-size:.74rem;font-weight:700}
+.badge.yes{background:#dcfce7;color:#15803d}
+.badge.no{background:#fee2e2;color:#b91c1c}
+.cat-tag{background:#eef2ff;color:#4338ca;font-size:.72rem;font-weight:700;padding:3px 9px;border-radius:7px}
+.del-btn{border:none;cursor:pointer;background:#fee2e2;color:#b91c1c;font-weight:700;font-size:.82rem;
+    padding:8px 14px;border-radius:9px;transition:.15s;display:inline-flex;align-items:center;gap:5px}
+.del-btn:hover{background:#fecaca}
+
+.empty{padding:50px 20px;text-align:center;color:var(--muted)}
+.empty .ei{font-size:2.6rem;margin-bottom:8px}
+
+/* toast */
+#aToast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:#1d1712;color:#fff;
+    padding:12px 22px;border-radius:11px;font-size:.9rem;opacity:0;transition:.3s;z-index:999;box-shadow:0 8px 22px rgba(0,0,0,.25)}

@@ -1,0 +1,63 @@
+/* =====================================================================
+   ZyberBite — Checkout page
+   ===================================================================== */
+.copg{--o:#ff6b35;--o2:#ff8a4c;--ink:#1d1712;--muted:#8a7f76;--line:#eee7df;--cream:#fff8f2}
+.copg{background:#faf7f3;min-height:calc(100vh - 64px);padding:30px 0 60px}
+
+.co-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.co-head h1{font-size:1.8rem;font-weight:800;letter-spacing:-.5px}
+.co-sub{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+
+/* progress steps */
+.co-steps{display:flex;align-items:center;gap:8px;margin-bottom:26px;flex-wrap:wrap}
+.co-steps .st{display:flex;align-items:center;gap:8px;font-size:.85rem;font-weight:700;color:var(--muted)}
+.co-steps .st .n{width:26px;height:26px;border-radius:50%;background:#ece6df;color:var(--muted);
+    display:flex;align-items:center;justify-content:center;font-size:.8rem}
+.co-steps .st.done .n,.co-steps .st.active .n{background:linear-gradient(135deg,var(--o),var(--o2));color:#fff}
+.co-steps .st.done,.co-steps .st.active{color:var(--ink)}
+.co-steps .bar{flex:1;height:2px;background:#ece6df;min-width:24px}
+
+.co-layout{display:grid;grid-template-columns:1fr 340px;gap:22px;align-items:start}
+@media(max-width:860px){.co-layout{grid-template-columns:1fr}}
+
+.co-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:20px}
+.co-card .h{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:9px;font-weight:700}
+.co-card .h .i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#fff1e8,#ffe0cc);
+    display:flex;align-items:center;justify-content:center}
+.co-card .b{padding:20px}
+
+.fg{margin-bottom:14px}
+.fg label{display:block;font-weight:600;font-size:.82rem;margin-bottom:6px;color:#5b5249}
+.fg input,.fg textarea{width:100%;padding:12px 13px;border:1.6px solid var(--line);border-radius:11px;
+    font-size:.93rem;font-family:inherit;background:var(--cream);transition:.16s}
+.fg input:focus,.fg textarea:focus{outline:none;border-color:var(--o);background:#fff;box-shadow:0 0 0 3px rgba(255,107,53,.13)}
+.fg-row{display:flex;gap:12px}.fg-row .fg{flex:1}
+
+/* payment options as cards */
+.pay-opt{display:flex;align-items:center;gap:14px;border:1.8px solid var(--line);border-radius:13px;
+    padding:14px 16px;cursor:pointer;margin-bottom:12px;transition:.16s;background:var(--cream)}
+.pay-opt:hover{border-color:var(--o2)}
+.pay-opt.sel{border-color:var(--o);background:#fff7f2;box-shadow:0 0 0 3px rgba(255,107,53,.12)}
+.pay-opt input{display:none}
+.pay-opt .pi{width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;
+    font-size:1.4rem;background:#fff;border:1px solid var(--line);flex-shrink:0}
+.pay-opt .pt b{display:block;font-size:.96rem}
+.pay-opt .pt span{font-size:.8rem;color:var(--muted)}
+.pay-opt .radio{margin-left:auto;width:22px;height:22px;border-radius:50%;border:2px solid #d8cfc6;flex-shrink:0;position:relative}
+.pay-opt.sel .radio{border-color:var(--o)}
+.pay-opt.sel .radio::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--o)}
+
+/* summary */
+.co-summary{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;position:sticky;top:84px}
+.co-summary h3{font-size:1.15rem;font-weight:800;margin-bottom:16px}
+.co-line{display:flex;justify-content:space-between;gap:12px;font-size:.88rem;margin-bottom:10px}
+.co-line .nm{color:#5b5249}.co-line .nm small{color:var(--muted)}
+.co-line .vv{font-weight:700;white-space:nowrap}
+.co-div{border-top:1px dashed var(--line);margin:14px 0}
+.co-tot{display:flex;justify-content:space-between;font-size:1.3rem;font-weight:800}
+.co-tot .v{color:#e85a28}
+.place-btn{width:100%;border:none;cursor:pointer;color:#fff;font-weight:800;font-size:1rem;padding:15px;border-radius:13px;
+    margin-top:18px;background:linear-gradient(135deg,var(--o),#ff4d6d);box-shadow:0 10px 22px rgba(255,77,109,.35);transition:.18s}
+.place-btn:hover{transform:translateY(-2px)}
+.co-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px;line-height:1.6}
+.alert{padding:12px 14px;border-radius:12px;margin-bottom:16px;font-size:.9rem;background:#fee2e2;color:#b91c1c}

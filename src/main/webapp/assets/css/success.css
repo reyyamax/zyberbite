@@ -1,0 +1,57 @@
+/* =====================================================================
+   ZyberBite — Order Success / Confirmation page
+   ===================================================================== */
+.scpg{--o:#ff6b35;--o2:#ff8a4c;--ink:#1d1712;--muted:#8a7f76;--line:#eee7df;--cream:#fff8f2;--green:#22c55e}
+.scpg{background:#faf7f3;min-height:calc(100vh - 64px);padding:40px 0 60px;display:flex;justify-content:center}
+
+.sc-card{width:100%;max-width:580px;background:#fff;border:1px solid var(--line);border-radius:22px;
+    overflow:hidden;box-shadow:0 20px 50px rgba(31,36,48,.1)}
+
+.sc-top{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;text-align:center;padding:36px 24px 30px;position:relative;overflow:hidden}
+.sc-top::after{content:"🎉";position:absolute;font-size:9rem;right:-20px;top:-30px;opacity:.13}
+.sc-check{width:80px;height:80px;border-radius:50%;background:rgba(255,255,255,.22);margin:0 auto 16px;
+    display:flex;align-items:center;justify-content:center;font-size:2.6rem;animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.sc-top h1{font-size:1.8rem;font-weight:800;margin-bottom:4px}
+.sc-top p{opacity:.95;font-size:.95rem}
+
+.sc-body{padding:26px 28px}
+
+/* live status banner */
+.sc-status{display:flex;align-items:center;gap:12px;background:var(--cream);border:1px solid var(--line);
+    border-radius:14px;padding:14px 16px;margin-bottom:22px}
+.sc-status .si{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--o),var(--o2));
+    color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.sc-status .stext b{display:block;font-size:1rem}
+.sc-status .stext span{font-size:.82rem;color:var(--muted)}
+.sc-status .eta{margin-left:auto;text-align:right}
+.sc-status .eta .n{font-weight:800;color:var(--o);font-size:1.1rem}
+.sc-status .eta .l{font-size:.72rem;color:var(--muted)}
+
+/* tracker */
+.sc-track{display:flex;align-items:flex-start;margin:8px 0 26px}
+.sc-node{flex:1;display:flex;flex-direction:column;align-items:center;position:relative;font-size:.74rem;color:var(--muted);font-weight:600;text-align:center}
+.sc-node .dot{width:34px;height:34px;border-radius:50%;background:#ece6df;color:#fff;display:flex;align-items:center;
+    justify-content:center;font-size:.95rem;margin-bottom:7px;z-index:2;transition:.3s}
+.sc-node.on .dot{background:linear-gradient(135deg,var(--o),var(--o2));box-shadow:0 6px 14px rgba(255,107,53,.35)}
+.sc-node.on{color:var(--ink)}
+.sc-node .seg{position:absolute;top:16px;left:50%;width:100%;height:3px;background:#ece6df;z-index:1}
+.sc-node.on .seg{background:linear-gradient(90deg,var(--o),var(--o2))}
+.sc-node:last-child .seg{display:none}
+
+/* details */
+.sc-rows{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.sc-row{display:flex;justify-content:space-between;padding:12px 16px;font-size:.9rem;border-bottom:1px solid var(--line)}
+.sc-row:last-child{border-bottom:none}
+.sc-row .k{color:var(--muted)}.sc-row .v{font-weight:700;text-align:right}
+.sc-row .v.price{color:#e85a28}
+
+.sc-actions{display:flex;gap:12px;margin-top:22px}
+.sc-actions a{flex:1;text-align:center;padding:13px;border-radius:12px;font-weight:700;text-decoration:none;font-size:.92rem;transition:.16s}
+.sc-actions .ghost{background:#fff;border:1.6px solid var(--o);color:var(--o)}
+.sc-actions .ghost:hover{background:#fff7f2}
+.sc-actions .primary{background:linear-gradient(135deg,var(--o),var(--o2));color:#fff;box-shadow:0 8px 18px rgba(255,107,53,.3)}
+.sc-actions .primary:hover{transform:translateY(-2px)}
+.sc-live{text-align:center;font-size:.78rem;color:var(--muted);margin-top:14px}
+.sc-live .dotpulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-right:5px;animation:pl 1.4s infinite}
+@keyframes pl{50%{opacity:.3}}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- ===== Database connection (edit user/password to match MySQL Workbench) ===== -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/zyberbite?useSSL=false&amp;serverTimezone=UTC&amp;allowPublicKeyRetrieval=true</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">!2005?Raihan!</property>
+
+        <!-- ===== Hibernate settings ===== -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+        <!-- validate against schema you created with the SQL script; use 'update' to auto-create -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Built-in connection pool size -->
+        <property name="hibernate.connection.pool_size">10</property>
+        <property name="hibernate.current_session_context_class">thread</property>
+
+        <!-- ===== Mapped entities ===== -->
+        <mapping class="com.zyberbite.model.User"/>
+        <mapping class="com.zyberbite.model.Restaurant"/>
+        <mapping class="com.zyberbite.model.Category"/>
+        <mapping class="com.zyberbite.model.FoodItem"/>
+        <mapping class="com.zyberbite.model.Order"/>
+        <mapping class="com.zyberbite.model.OrderItem"/>
+        <mapping class="com.zyberbite.model.CartItem"/>
+    </session-factory>
+</hibernate-configuration>
